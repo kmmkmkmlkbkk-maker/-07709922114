@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معجون الطماطم الفاخر - شركة الطارق</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* تعريف الألوان المخصصة */
+        :root {
+            --color-tomato-red: #C9302C; /* أحمر داكن وغني */
+            --color-fresh-green: #38A169; /* أخضر طبيعي */
+            --color-text-dark: #2C3E50;
+            --color-bg-light: #F7F7F7; 
+        }
+
+        /* تطبيق الخط والاتجاه */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-bg-light);
+            color: var(--color-text-dark);
+            direction: rtl; 
+            scroll-behavior: smooth;
+        }
+
+        /* تنسيق الزر الأحمر الأنيق */
+        .tomato-button {
+            background-color: var(--color-tomato-red);
+            color: white;
+            transition: all 0.3s ease-in-out;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            box-shadow: 0 10px 20px rgba(201, 48, 44, 0.4);
+        }
+        .tomato-button:hover {
+            background-color: #A02622; 
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(201, 48, 44, 0.6);
+        }
+
+        /* تنسيق بطاقات المميزات - تركيز على اللون الأخضر للنضارة */
+        .feature-card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-bottom: 4px solid var(--color-fresh-green); /* خط أخضر للنضارة */
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+        }
+        
+        /* تنسيق حقول الإدخال */
+        input[type="text"], input[type="number"], textarea {
+            border: 1px solid #D1D5DB;
+            background-color: white;
+            transition: border-color 0.3s;
+        }
+        input[type="text"]:focus, input[type="number"]:focus, textarea:focus {
+            border-color: var(--color-tomato-red);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(201, 48, 44, 0.2);
+        }
+
+        /* تأثير التظليل على الصورة في قسم البطل (Hero) */
+        .product-video-container {
+            transition: transform 0.5s ease;
+        }
+        .product-video-container:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    
+    <!-- قسم شريط التنقل (Header) -->
+    <header class="sticky top-0 w-full z-20 py-4 border-b border-gray-200 bg-white shadow-md">
+        <nav class="flex justify-between items-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-3xl font-extrabold tracking-tight" style="color: var(--color-tomato-red);">شركة الطارق</h1>
+            <div class="space-x-4 space-x-reverse hidden md:flex font-medium">
+                <a href="#product" class="text-gray-600 hover:text-gray-900 transition duration-200">المنتج</a>
+                <a href="#quality" class="text-gray-600 hover:text-gray-900 transition duration-200">الجودة والنقاء</a>
+                <a href="#order-form" class="text-gray-600 hover:text-gray-900 transition duration-200">اطلب الآن</a>
+            </div>
+            <a href="#order-form" class="tomato-button px-5 py-2 text-sm rounded-full shadow-lg">اطلب الآن</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <!-- قسم المنتج الرئيسي (Hero Section) -->
+        <section id="product" class="bg-white pt-32 pb-24 lg:pt-40 lg:pb-32 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-12">
+                
+                <!-- المحتوى النصي -->
+                <div class="lg:w-1/2 text-center lg:text-right order-2 lg:order-1">
+                    <span class="text-xl font-bold uppercase block mb-3" style="color: var(--color-fresh-green);">100% طماطم حقيقية</span>
+                    <h2 class="text-6xl sm:text-7xl lg:text-8xl font-black leading-snug mb-6" style="color: var(--color-text-dark);">
+                        عمق الطعم. <span class="block" style="color: var(--color-tomato-red);">إرث النضارة.</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-10 max-w-xl lg:max-w-none lg:mr-auto">
+                        معجون "الطعم الأصيل" هو نتيجة ساعات من العناية بالطماطم الناضجة والمختارة يدوياً. نكهة غنية تليق بمائدتك.
+                    </p>
+                    <a href="#order-form" class="tomato-button px-10 py-4 text-xl rounded-xl inline-block shadow-2xl">
+                        اكتشف فرق النكهة
+                    </a>
+                </div>
+
+                <!-- فيديو المنتج (تم إدخال رابط الفيديو الجديد) -->
+                <div class="lg:w-1/2 relative flex justify-center mt-10 lg:mt-0 order-1 lg:order-2 product-video-container">
+                    <video src="https://c.top4top.io/m_3599l5z890.mp4" 
+                           autoplay loop muted playsinline 
+                           alt="فيديو دوران عبوة معجون الطماطم الفاخر" 
+                           class="rounded-3xl shadow-2xl w-full max-w-xs sm:max-w-sm lg:max-w-md object-cover"
+                           style="border: 8px solid white; outline: 1px solid #C9302C;">
+                    </video>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- قسم المميزات والجودة (يحتفظ بالصور الثابتة ليكون خفيفاً) -->
+        <section id="quality" class="py-20 bg-gray-50 border-t border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-lg font-semibold uppercase" style="color: var(--color-fresh-green);">من المزرعة إلى مطبخك</span>
+                    <h3 class="text-4xl sm:text-5xl font-extrabold mt-2">رحلة النضارة التي نصنعها.</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- بطاقة الميزة 1: الحصاد -->
+                    <div class="p-8 feature-card rounded-2xl text-center">
+                        <img src="https://k.top4top.io/p_3599orxox0.jpg" 
+                             alt="مزرعة طماطم" class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg object-cover">
+                        <h4 class="text-2xl font-bold mb-3">أفضل أنواع الحصاد</h4>
+                        <p class="text-gray-600">نختار الطماطم الأجود من مزارعنا الخاصة لضمان أعلى مستويات التركيز والجودة.</p>
+                    </div>
+
+                    <!-- بطاقة الميزة 2: النقاء -->
+                    <div class="p-8 feature-card rounded-2xl text-center">
+                        <img src="https://h.top4top.io/p_35997u0kb0.jpg" 
+                             alt="تكوين نقي" class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg object-cover">
+                        <h4 class="text-2xl font-bold mb-3">لا إضافات، لا نكهات صناعية</h4>
+                        <p class="text-gray-600">التزامنا هو تقديم معجون طبيعي 100% دون أي مواد حافظة أو ملونات صناعية.</p>
+                    </div>
+
+                    <!-- بطاقة الميزة 3: التغليف -->
+                    <div class="p-8 feature-card rounded-2xl text-center">
+                        <img src="https://h.top4top.io/p_3599l7lrp0.jpg" 
+                             alt="تغليف معجون" class="w-20 h-20 mx-auto mb-4 rounded-full shadow-lg object-cover">
+                        <h4 class="text-2xl font-bold mb-3">تغليف معقم ومحكم</h4>
+                        <p class="text-gray-600">نستخدم أحدث تقنيات التعبئة لضمان بقاء النكهة طازجة حتى اللحظة الأخيرة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نموذج الطلب (Order Form) -->
+        <section id="order-form" class="py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="text-lg font-semibold uppercase" style="color: var(--color-tomato-red);">طلب توصيل سريع</span>
+                    <h3 class="text-4xl sm:text-5xl font-extrabold mt-2 mb-4">اطلب الآن وابدأ الطبخ.</h3>
+                </div>
+
+                <div class="bg-gray-50 p-6 sm:p-10 rounded-2xl shadow-inner border border-gray-200">
+                    <form id="orderForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- الاسم الكامل -->
+                        <div>
+                            <label for="fullName" class="block text-sm font-medium mb-2 text-gray-700">الاسم الكامل</label>
+                            <input type="text" id="fullName" name="fullName" required 
+                                   class="w-full px-4 py-3 rounded-lg focus:ring-0" placeholder="الاسم كما في الهوية">
+                        </div>
+
+                        <!-- رقم الهاتف -->
+                        <div>
+                            <label for="phone" class="block text-sm font-medium mb-2 text-gray-700">رقم الهاتف</label>
+                            <input type="text" id="phone" name="phone" required 
+                                   class="w-full px-4 py-3 rounded-lg focus:ring-0" placeholder="للتواصل وتأكيد الطلب">
+                        </div>
+
+                        <!-- الكمية المطلوبة (تم التعديل إلى 'كرتون' فقط) -->
+                        <div>
+                            <label for="quantity" class="block text-sm font-medium mb-2 text-gray-700">الكمية المطلوبة (كرتون)</label>
+                            <input type="number" id="quantity" name="quantity" required min="1" value="1" 
+                                   class="w-full px-4 py-3 rounded-lg focus:ring-0">
+                        </div>
+
+                        <!-- المدينة / الموقع -->
+                        <div>
+                            <label for="city" class="block text-sm font-medium mb-2 text-gray-700">المدينة / الموقع</label>
+                            <input type="text" id="city" name="city" required 
+                                   class="w-full px-4 py-3 rounded-lg focus:ring-0" placeholder="مثال: بغداد - الكرادة">
+                        </div>
+
+                        <!-- ملاحظات إضافية -->
+                        <div class="md:col-span-2">
+                            <label for="notes" class="block text-sm font-medium mb-2 text-gray-700">ملاحظات إضافية (اختياري)</label>
+                            <textarea id="notes" name="notes" rows="3" 
+                                      class="w-full px-4 py-3 rounded-lg resize-none focus:ring-0" placeholder="أي تفاصيل خاصة بعنوان التوصيل"></textarea>
+                        </div>
+
+                        <!-- زر الإرسال -->
+                        <div class="md:col-span-2 text-center mt-4">
+                            <button type="submit" class="tomato-button w-full sm:w-2/3 px-8 py-4 text-xl rounded-xl shadow-xl">
+                                إرسال طلب الشراء
+                            </button>
+                        </div>
+
+                    </form>
+
+                    <!-- رسالة التأكيد -->
+                    <div id="confirmationMessage" class="hidden mt-8 p-6 rounded-xl text-center border-2 border-green-500 bg-green-50">
+                        <p class="text-xl font-bold text-green-700">🎉 تم تسجيل طلبك بنجاح!</p>
+                        <p class="text-gray-600 mt-2">سيتم إرسال تفاصيل الطلب إلى البريد الإلكتروني: <span class="font-semibold text-gray-800">info@tariqfoods.com</span>.</p>
+                    </div>
+                    
+                    <!-- رسالة الخطأ -->
+                    <div id="errorMessage" class="hidden mt-8 p-6 rounded-xl text-center border-2 border-red-500 bg-red-50">
+                        <p class="text-xl font-bold text-red-700">🚨 خطأ في البيانات!</p>
+                        <p class="text-gray-600 mt-2" id="errorText"></p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- قسم تذييل الصفحة (Footer) -->
+        <footer class="text-center py-8 border-t border-gray-200 bg-white">
+            <p class="text-sm text-gray-500">حقوق النشر محفوظة &copy; 2025. شركة الطارق.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // دالة لإظهار رسائل الحالة (بديل لـ alert() و confirm() لإبقاء التصميم احترافياً)
+        function showStatus(message, type = 'confirmation') {
+            const confirmation = document.getElementById('confirmationMessage');
+            const error = document.getElementById('errorMessage');
+            const errorText = document.getElementById('errorText');
+
+            confirmation.classList.add('hidden');
+            error.classList.add('hidden');
+
+            if (type === 'confirmation') {
+                confirmation.classList.remove('hidden');
+            } else if (type === 'error') {
+                errorText.textContent = message;
+                error.classList.remove('hidden');
+            }
+            
+            // إخفاء الرسائل بعد 5 ثواني
+            setTimeout(() => {
+                confirmation.classList.add('hidden');
+                error.classList.add('hidden');
+            }, 7000); // زيادة المدة قليلاً ليتمكن المستخدم من قراءة الرسالة
+        }
+
+        document.getElementById('orderForm').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+
+            const form = event.target;
+            const quantityInput = document.getElementById('quantity');
+            const quantity = parseInt(quantityInput.value);
+
+            // التحقق من صحة الكمية
+            if (quantity < 1 || isNaN(quantity)) {
+                showStatus('الرجاء إدخال كمية صحيحة لا تقل عن 1.', 'error');
+                quantityInput.focus();
+                return;
+            }
+
+            // جمع بيانات النموذج
+            const formData = {
+                fullName: document.getElementById('fullName').value,
+                phone: document.getElementById('phone').value,
+                quantity: quantity,
+                unit: 'كرتون',
+                city: document.getElementById('city').value,
+                notes: document.getElementById('notes').value,
+            };
+            
+            const targetEmail = 'info@tariqfoods.com';
+
+            // محاكاة عملية إرسال ناجحة
+            showStatus('تم تسجيل طلبك بنجاح!', 'confirmation');
+            
+            // مسح بيانات النموذج بعد الإرسال
+            form.reset();
+
+            // رسالة محاكاة الإرسال إلى البريد الإلكتروني (تظهر في الكونسول للتأكيد)
+            console.log(`--- محاكاة إرسال طلب شراء جديد إلى: ${targetEmail} ---`);
+            console.log("بيانات الطلب:", formData);
+        });
+    </script>
+</body>
+</html>
+
